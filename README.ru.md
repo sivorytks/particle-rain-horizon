@@ -37,9 +37,9 @@
 |---|---|
 | ![Дождь над деревней ночью](docs/screenshots/village-night.webp) | ![Сильный дождь у факела в деревне](docs/screenshots/village-day.webp) |
 
-Дождь за окном:
+Потёки дождя на стекле:
 
-![Дождь снаружи через стеклянное окно](docs/screenshots/window.webp)
+![Дождевые струи стекают по стеклу](docs/screenshots/window.webp)
 
 ## Что есть в моде
 

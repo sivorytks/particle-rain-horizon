@@ -37,9 +37,9 @@
 |---|---|
 | ![Rain over a village at night](docs/screenshots/village-night.webp) | ![Heavy rain by a torch in a village](docs/screenshots/village-day.webp) |
 
-Rain seen through a window:
+Rain streaks running down glass:
 
-![Rain falling outside, seen through a glass window](docs/screenshots/window.webp)
+![Streaks of rain running down a glass window](docs/screenshots/window.webp)
 
 ## What you get
 
