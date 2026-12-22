@@ -21,7 +21,7 @@
 
 ## Screenshots
 
-![A sandstorm in motion](docs/screenshots/sandstorm.gif)
+![A sandstorm in motion](docs/screenshots/sandstorm-motion.webp)
 
 ![A sandstorm in a desert village](docs/screenshots/sandstorm.webp)
 
