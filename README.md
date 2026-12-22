@@ -21,6 +21,12 @@
 
 ## Screenshots
 
+![A sandstorm in a desert village](docs/screenshots/sandstorm.webp)
+
+| Tumbleweeds | Snow at night |
+|---|---|
+| ![Dry bushes rolling across the desert](docs/screenshots/tumbleweeds.webp) | ![Snow falling over a valley at night](docs/screenshots/snow-night.webp) |
+
 | Village at night | Downpour by day |
 |---|---|
 | ![Rain over a village at night](docs/screenshots/village-night.webp) | ![Heavy rain by a torch in a village](docs/screenshots/village-day.webp) |
