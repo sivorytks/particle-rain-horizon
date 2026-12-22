@@ -1,4 +1,9 @@
 <p align="center">
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-7c4dff?style=for-the-badge"></a>
+  <a href="README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-2b2b3a?style=for-the-badge"></a>
+</p>
+
+<p align="center">
   <img src="icon.png" width="128" alt="">
 </p>
 
@@ -11,8 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sivorytks/particle-rain-horizon/releases/latest"><b>Download</b></a> ·
-  <a href="#по-русски">По-русски</a>
+  <a href="https://github.com/sivorytks/particle-rain-horizon/releases/latest"><b>Download</b></a>
 </p>
 
 <p align="center">
@@ -91,18 +95,6 @@ tools, install the GNU toolchain and run `.\build.ps1` instead.
 
 Your effect changes are saved to `config/particlerain-particles.json`. A resource pack can change
 effects with `assets/particlerain/particles.json`, as in the original.
-
-## По-русски
-
-Неофициальный порт мода **Particle Rain** (автор PigCart) на Horizon. Дождь, снег и песчаные бури из
-настоящих частиц вместо плоских «занавесок».
-
-- Все 16 эффектов версии 4.0.5, ветер и звуки.
-- Экраны настроек как в оригинале: команда `/particlerain`.
-- Только клиент, работает на любом сервере.
-
-**Установка:** скачайте `particlerain.hmod` из [последнего релиза](https://github.com/sivorytks/particle-rain-horizon/releases/latest)
-и добавьте в свой инстанс в Horizon Launcher как мод из файла.
 
 ## Credits and licence
 
