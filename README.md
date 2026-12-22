@@ -15,6 +15,20 @@
   <a href="#по-русски">По-русски</a>
 </p>
 
+<p align="center">
+  <img src="docs/screenshots/night-rain.webp" alt="A thunderstorm over a hill at night">
+</p>
+
+## Screenshots
+
+| Village at night | Downpour by day |
+|---|---|
+| ![Rain over a village at night](docs/screenshots/village-night.webp) | ![Heavy rain by a torch in a village](docs/screenshots/village-day.webp) |
+
+Rain seen through a window:
+
+![Rain falling outside, seen through a glass window](docs/screenshots/window.webp)
+
 ## What you get
 
 - All 16 effects of Particle Rain 4.0.5: rain, heavy rain, snow, blizzard, dust, sandstorm haze, ripples,
