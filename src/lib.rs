@@ -413,14 +413,18 @@ impl Hooks for ParticleRain {
             host.mod_screen_close(MOD_ID);
         }
         let opening = state().as_ref().is_some_and(|s| s.opening > 0);
-        if opening && host.current_screen().is_some() {
-            // The chat, or a page of the settings with its parents under it.
-            host.close_screen();
-        } else if opening {
+        if opening {
+            // The chat, or a page of the settings with its parents under it: all closed
+            // within this tick, so that no frame shows what is underneath.
+            for _ in 0..8 {
+                if host.current_screen().is_none() || !host.close_screen() {
+                    break;
+                }
+            }
             let open = host.mod_screen_open(MOD_ID);
-            if let Some(state) = state().as_mut() {
+            if let Some(state) = state().as_mut().filter(|_| open) {
                 state.opening = 0;
-                state.editor = open.then(Editor::new);
+                state.editor = Some(Editor::new());
             }
         }
     }
@@ -579,7 +583,6 @@ impl Hooks for ParticleRain {
             // The editor shows over the world, once the settings page is gone.
             if host.client_session().client_level().is_some() {
                 state().get_or_insert_with(State::default).opening = 20;
-                host.close_screen();
             }
             return;
         }
