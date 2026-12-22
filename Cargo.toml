@@ -1,0 +1,22 @@
+[package]
+name = "mod-particlerain"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Particle Rain (unofficial port) for Horizon."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by any `cargo horizon-mod` command.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+png = "0.17"
+
+[workspace]
+
+[package.metadata.horizon]
+sdk = "c666da0ce8ba97d5542e9d321d40f9df10455e29"

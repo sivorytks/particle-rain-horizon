@@ -1,0 +1,14 @@
+id = "particlerain"
+name = "Particle Rain (unofficial port)"
+version = "0.1.0"
+description = "Replaces weather with prettier particle effects."
+authors = ["sivorytks", "Claude"]
+license = "MIT"
+credits = "Port of Particle Rain by PigCart (MIT, https://modrinth.com/mod/particle-rain). Not affiliated with Particle Rain."
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "42bdc92550ff091a3b79020b84a5a934cccbea72ee3bc348fb3c37e7cb6186daefe3999699582fbf4353676b980c683bb2e9536c67cb31e41d26aa2cdd49ca2c"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
